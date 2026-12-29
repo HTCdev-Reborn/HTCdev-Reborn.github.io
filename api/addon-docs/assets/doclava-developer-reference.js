@@ -215,7 +215,7 @@ function get_node(me, mom)
 
 function this_page_relative(toroot)
 {
-  var full = document.location.pathname;
+  var full = document.location.pathname.replace(/([^\/])$/, '$1.html').replace(/\.html\.html$/, '.html');
   var file = "";
   if (toroot.substr(0, 1) == "/") {
     if (full.substr(0, toroot.length) == toroot) {
