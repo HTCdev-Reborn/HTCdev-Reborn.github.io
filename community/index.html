@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>HTC Drivers, S-OFF and Unlock Resources | HTCdev Reborn</title>
+<meta name="description" content="HTC USB drivers, ADB and fastboot tools, and community S-OFF and unlock methods by device.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HTCdev Reborn">
+<meta property="og:title" content="HTC Drivers, S-OFF and Unlock Resources | HTCdev Reborn">
+<meta property="og:description" content="HTC USB drivers, ADB and fastboot tools, and community S-OFF and unlock methods by device.">
+<meta property="og:url" content="https://htcdev-reborn.github.io/community/">
+<meta property="og:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HTC Drivers, S-OFF and Unlock Resources | HTCdev Reborn">
+<meta name="twitter:description" content="HTC USB drivers, ADB and fastboot tools, and community S-OFF and unlock methods by device.">
+<meta name="twitter:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://htcdev-reborn.github.io/community/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "HTC Drivers, S-OFF and Unlock Resources", "description": "HTC USB drivers, ADB and fastboot tools, and community S-OFF and unlock methods by device.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "HTCdev Reborn", "description": "Unofficial community archive of htcdev.com: HTC kernel source code, bootloader unlock guides and OpenSense SDK documentation.", "url": "https://htcdev-reborn.github.io/"}, "url": "https://htcdev-reborn.github.io/community/", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://htcdev-reborn.github.io/"}, {"@type": "ListItem", "position": 2, "name": "HTC Drivers, S-OFF and Unlock Resources", "item": "https://htcdev-reborn.github.io/community/"}]}}</script>
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<link rel="stylesheet" href="/assets/css/global/reset.css">
+<link rel="stylesheet" href="/assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="/assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie8.css" /> <![endif]-->
+<link rel="stylesheet" href="/assets/css/reborn.css">
+<link rel="stylesheet" id="rv-dark" href="/assets/css/dark.css" media="screen and (prefers-color-scheme: dark)">
+<script type="text/javascript" src="/assets/js/theme.js"></script>
+</head>
+<body class="en rv-static">
+<a class="rv-skip" href="#main">Skip to main content</a>
+<div class="rv-banner" role="region" aria-label="Open letter to HTC"><strong>HTC is closing HTCdev on December 31, 2026.</strong> <span>Help keep bootloader unlocking possible.</span> <span class="rv-banner-links"><a href="/open-letter/">Read our open letter to HTC</a> <a href="/open-letter/#help">How you can help</a></span></div>
+  <div id="container">
+    <div id="nav" role="banner">
+      <div class="rv-logo"><a href="/" aria-label="HTCdev Reborn home"><span>HTCdev</span></a></div><span class="rv-logo-sub">REBORN</span>
+      <button type="button" class="rv-menu" aria-expanded="false">Menu</button>
+      <div class="rv-links" role="navigation" aria-label="Main"><ul>
+        <li><a href="/devcenter/" id="nav_dev_center" aria-label="Developer Center"><span>Developer Center</span></a></li>
+        <li><a href="/resources/" id="nav_quick_start" aria-label="Resources"><span>Resources</span></a></li>
+      </ul></div>
+      <p class="logout">Unofficial community archive <a href="/community/">Community</a><a href="/how-it-works/">How It Works</a></p>
+    </div>
+    <div id="main" role="main" tabindex="-1">
+      <div id="content_header"><h1>Community Documentation & Drivers</h1></div>
+      <div id="content_divider"></div>
+      <div class="rv-body">
+
+    <div class="rv-box">
+      <strong>Notice:</strong> Links below include both archived official HTCdev documentation and independent third-party community resources. Community tools are maintained outside HTC; always verify compatibility with your exact device model, carrier, CID/MID, and HBOOT version before flashing.
+    </div>
+
+    <h3 role="heading" aria-level="2">1. Official Archived HTCdev Guides (Local)</h3>
+    <ul>
+      <li><a href="/bootloader/unlock-instructions/">Bootloader Unlock Instructions (Steps 1&ndash;4)</a> &amp; <a href="/bootloader/unlock-instructions/page-2/">Page 2</a> / <a href="/bootloader/unlock-instructions/page-3/">Page 3</a> / <a href="/bootloader/unlock-instructions/page-4/">Page 4</a></li>
+      <li><a href="/images/uploads/bootloader/Unlock_Bootloader_Workflow.pdf">Official Unlock Bootloader Workflow (PDF)</a></li>
+      <li><a href="/bootloader/rom_flashing_guide/">ROM Flashing Guide</a> &amp; <a href="/bootloader/building_kernels/">Building Kernels Guide</a></li>
+      <li><a href="/bootloader/about_unlock_process/">About Unlock &amp; S-ON</a> &amp; <a href="/bootloader/faq/">Bootloader FAQ</a></li>
+      <li><a href="/devcenter/opensense-sdk/opensense-overview/">HTC OpenSense SDK Documentation</a></li>
+      <li>Pages HTC had unlinked or removed: <a href="/resources/windows-phone/">Windows Phone Basics</a>, <a href="/resources/market-your-app/">Market Your App</a>, <a href="/resources/links/">Partner Resource Links</a>, <a href="/devcenter/opensense-sdk/android-quickguides/">Android QuickGuides</a> and <a href="/devcenter/opensense-sdk/mdm/">HTCpro MDM</a></li>
+    </ul>
+
+    <h3>2. USB Drivers &amp; Fastboot / ADB Tools</h3>
+    <table class="rv-table">
+      <thead>
+        <tr><th>Tool / Driver</th><th>Purpose</th><th>Source / Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>HTCdev Original Fastboot Packages (Local Mirror)</strong></td>
+          <td>HTC's original standalone <code>fastboot</code> binaries archived directly from <code>htcdev.com/images/uploads/</code>.</td>
+          <td>
+            <a href="/images/uploads/fastboot-win.zip">fastboot-win.zip</a> (82 KB, SHA-256: <code>9fd044df9c23...</code>)<br />
+            <a href="/images/uploads/fastboot-mac.zip">fastboot-mac.zip</a> (58 KB, SHA-256: <code>a5484b740a74...</code>)<br />
+            <a href="/images/uploads/fastboot-linux.zip">fastboot-linux.zip</a> (60 KB, SHA-256: <code>0b8862a1fc06...</code>)
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Android SDK Platform-Tools (ADB &amp; Fastboot)</strong></td>
+          <td>Required for <code>fastboot oem get_identifier_token</code>, flashing <code>Unlock_code.bin</code>, and flashing recoveries/images.</td>
+          <td><a href="https://developer.android.com/tools/releases/platform-tools" target="_blank" rel="noopener">developer.android.com/tools/releases/platform-tools</a> (Windows, macOS, Linux)</td>
+        </tr>
+        <tr>
+          <td><strong>HTC USB Drivers (HTC BMP USB Driver)</strong></td>
+          <td>Windows ADB / Fastboot / RUU USB drivers for legacy HTC phones (Windows 7/8/10/11).</td>
+          <td>Originally bundled with HTC Sync Manager; community-mirrored standalone installers are indexed on <a href="https://xdaforums.com/" target="_blank" rel="noopener">XDA Forums</a> (search your device forum for verified SHA-256 copies).</td>
+        </tr>
+        <tr>
+          <td><strong>Linux udev Rules for HTC</strong></td>
+          <td>Allows non-root <code>adb</code> and <code>fastboot</code> access on Linux.</td>
+          <td>Vendor ID <code>0bb4</code> (e.g., <code>SUBSYSTEM=="usb", ATTR{idVendor}=="0bb4", MODE="0666", GROUP="plugdev"</code>).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>3. Historical Community S-OFF &amp; Unlock Documentation</h3>
+    <p>After HTC's official signing server shuts down, unlocking devices that do not already have a saved <code>Unlock_code.bin</code> depends on model- and HBOOT-specific community methods documented over the years:</p>
+    <table class="rv-table">
+      <thead>
+        <tr><th>Historical Method</th><th>Typical Era / Devices</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Revolutionary / AlphaRev</strong></td>
+          <td>Early HTC Android (Desire, Wildfire S, EVO 4G, Incredible, Sensation, Flyer)</td>
+          <td>Legacy S-OFF for early HBOOT versions; historical documentation preserved on XDA Forums and Internet Archive.</td>
+        </tr>
+        <tr>
+          <td><strong>JuopunutBear / Facepalm / Moonshine / RevOne</strong></td>
+          <td>2012&ndash;2013 HTC devices (One S, One X/XL, Droid DNA, One M7 early HBOOT)</td>
+          <td>Device- and firmware-specific S-OFF methods; exact HBOOT version match required.</td>
+        </tr>
+        <tr>
+          <td><strong>Rumrunner / Firewater</strong></td>
+          <td>HTC One M7, One M8 (early firmware), Droid DNA, Butterfly</td>
+          <td>Historical S-OFF tools; patched on later HTC firmware updates.</td>
+        </tr>
+        <tr>
+          <td><strong>SunShine</strong></td>
+          <td>HTC One M7, M8, M9, HTC 10, U11, and select later models</td>
+          <td>Third-party S-OFF / bootloader unlock utility (<a href="https://theroot.ninja/downloads.html" target="_blank" rel="noopener">theroot.ninja/downloads.html</a>). Note: <code>SunShine-latest.apk</code> returned HTTP 404 on theroot.ninja as of Dec 2026; check theroot.ninja or XDA Forums for current availability.</td>
+        </tr>
+        <tr>
+          <td><strong>XDA Forums &amp; LineageOS Wiki</strong></td>
+          <td>Device-specific RUUs, TWRP recoveries, custom ROMs, and HBOOT guides</td>
+          <td><a href="https://xdaforums.com/" target="_blank" rel="noopener">XDA Forums</a> &nbsp;|&nbsp; <a href="https://wiki.lineageos.org/" target="_blank" rel="noopener">LineageOS Wiki</a> &nbsp;|&nbsp; <a href="https://twrp.me/Devices/HTC/" target="_blank" rel="noopener">TWRP for HTC</a></td>
+        </tr>
+      </tbody>
+    </table>
+    
+      </div>
+      <div class="clear"></div>
+    </div>
+  </div>
+  <div id="footer_container" role="contentinfo"><div id="footer">
+    <a href="/" id="footer_logo" aria-label="HTCdev Reborn home"><span class="rv-footer-sub">REBORN</span></a>
+    <div class="left">
+      Unofficial community archive, not affiliated with HTC. Original content &copy; HTC Corporation.
+      <ul>
+        <li><a href="/legal/terms/">Terms of Use</a></li>
+        <li><a href="/legal/privacy/">Privacy Policy</a></li>
+        <li><a href="/about/">About HTCdev</a></li>
+        <li><a href="/how-it-works/">How It Works</a></li>
+        <li><a href="/open-letter/">Open Letter to HTC</a></li>
+        <li><a href="/community/">Community &amp; Drivers</a></li>
+      </ul>
+    </div>
+    <div class="rv-theme" role="group" aria-label="Color theme"><button type="button" data-theme="auto" aria-pressed="true">Auto</button><button type="button" data-theme="light" aria-pressed="false">Light</button><button type="button" data-theme="dark" aria-pressed="false">Dark</button></div>
+    <div class="right rv-credit"><span id="rv-cd-text">Official htcdev.com closes Dec 31, 2026</span><br />Made by <a href="https://kashcotton.com" target="_blank" rel="noopener">Kash Cotton</a></div>
+    <div class="clear"></div>
+  </div></div>
+<script type="text/javascript" src="/assets/js/reborn.js"></script>
+</body>
+</html>

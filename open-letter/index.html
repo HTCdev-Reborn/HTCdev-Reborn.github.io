@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>An Open Letter to HTC About Bootloader Unlocking | HTCdev Reborn</title>
+<meta name="description" content="A public request to HTC: release an offline bootloader unlock service before HTCdev closes on December 31, 2026.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HTCdev Reborn">
+<meta property="og:title" content="An Open Letter to HTC About Bootloader Unlocking | HTCdev Reborn">
+<meta property="og:description" content="A public request to HTC: release an offline bootloader unlock service before HTCdev closes on December 31, 2026.">
+<meta property="og:url" content="https://htcdev-reborn.github.io/open-letter/">
+<meta property="og:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="An Open Letter to HTC About Bootloader Unlocking | HTCdev Reborn">
+<meta name="twitter:description" content="A public request to HTC: release an offline bootloader unlock service before HTCdev closes on December 31, 2026.">
+<meta name="twitter:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://htcdev-reborn.github.io/open-letter/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "An Open Letter to HTC About Bootloader Unlocking", "description": "A public request to HTC: release an offline bootloader unlock service before HTCdev closes on December 31, 2026.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "HTCdev Reborn", "description": "Unofficial community archive of htcdev.com: HTC kernel source code, bootloader unlock guides and OpenSense SDK documentation.", "url": "https://htcdev-reborn.github.io/"}, "url": "https://htcdev-reborn.github.io/open-letter/", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://htcdev-reborn.github.io/"}, {"@type": "ListItem", "position": 2, "name": "An Open Letter to HTC About Bootloader Unlocking", "item": "https://htcdev-reborn.github.io/open-letter/"}]}}</script>
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<link rel="stylesheet" href="/assets/css/global/reset.css">
+<link rel="stylesheet" href="/assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="/assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie8.css" /> <![endif]-->
+<link rel="stylesheet" href="/assets/css/reborn.css">
+<link rel="stylesheet" id="rv-dark" href="/assets/css/dark.css" media="screen and (prefers-color-scheme: dark)">
+<script type="text/javascript" src="/assets/js/theme.js"></script>
+</head>
+<body class="en rv-static">
+<a class="rv-skip" href="#main">Skip to main content</a>
+<div class="rv-banner" role="region" aria-label="Open letter to HTC"><strong>HTC is closing HTCdev on December 31, 2026.</strong> <span>Help keep bootloader unlocking possible.</span> <span class="rv-banner-links"><a href="/open-letter/">Read our open letter to HTC</a> <a href="/open-letter/#help">How you can help</a></span></div>
+  <div id="container">
+    <div id="nav" role="banner">
+      <div class="rv-logo"><a href="/" aria-label="HTCdev Reborn home"><span>HTCdev</span></a></div><span class="rv-logo-sub">REBORN</span>
+      <button type="button" class="rv-menu" aria-expanded="false">Menu</button>
+      <div class="rv-links" role="navigation" aria-label="Main"><ul>
+        <li><a href="/devcenter/" id="nav_dev_center" aria-label="Developer Center"><span>Developer Center</span></a></li>
+        <li><a href="/resources/" id="nav_quick_start" aria-label="Resources"><span>Resources</span></a></li>
+      </ul></div>
+      <p class="logout">Unofficial community archive <a href="/community/">Community</a><a href="/how-it-works/">How It Works</a></p>
+    </div>
+    <div id="main" role="main" tabindex="-1">
+      <div id="content_header"><h1>An Open Letter to HTC</h1></div>
+      <div id="content_divider"></div>
+      <div class="rv-body">
+
+    <div class="rv-letter">
+    <p>December 28, 2026</p>
+
+    <p class="rv-letter-jump"><a href="#help">How you can help</a> &nbsp;|&nbsp; <a href="#email-htc">Email HTC yourself</a></p>
+
+    <p>To HTC Corporation,</p>
+
+    <p>On December 31, 2026, HTCdev will cease operations. When it does, the only official way to unlock the bootloader of an HTC phone will be gone. <strong>We ask you to release an offline unlock service before then, so that people who own these phones can still unlock them.</strong></p>
+
+    <h3 role="heading" aria-level="2">What will be lost</h3>
+    <p>To unlock a phone today, its owner copies an identifier token from the phone and submits it to HTCdev. Your server creates an <code>Unlock_code.bin</code> file for that phone and emails it back. Nobody else can create that file.</p>
+    <p>We are archiving the HTCdev guides, SDK documentation and download catalog. We cannot archive the unlock service, because it runs only on your server. After December 31, anyone who has not already saved their file will be left with instructions they cannot finish.</p>
+
+    <h3>What we are asking for</h3>
+    <p>Any one of these would solve the problem:</p>
+    <ol>
+      <li><strong>An offline unlock tool.</strong> A small program that takes an identifier token and creates the matching <code>Unlock_code.bin</code>, for every phone HTCdev supports today. This is our first choice.</li>
+      <li><strong>A final unlock file or update for each model.</strong> If you cannot release the signing key, sign one last file for each supported model that lets its owner unlock it without a server.</li>
+      <li><strong>More time.</strong> If neither can be ready by December 31, please keep the token page running, even with everything else on HTCdev closed, until one of them is.</li>
+    </ol>
+
+    <h3>Why it matters</h3>
+    <ul>
+      <li><strong>These phones still work.</strong> An unlocked phone can run newer community software after official updates have ended. That keeps it useful and out of the trash.</li>
+      <li><strong>The source code needs it.</strong> You published kernel source code for these phones. Without an unlocked bootloader, most owners cannot run a kernel they build from it.</li>
+      <li><strong>They are part of mobile history.</strong> HTC made some of the first and best-loved Android phones. Developers, collectors and museums should be able to study them and keep them running.</li>
+    </ul>
+
+    <h3>What we are not asking for</h3>
+    <p>We are not asking you to provide support, restore warranties, remove SIM locks or add phones that HTCdev does not support today. We understand that releasing a signing tool is a security decision. The second option above lets you keep your key private, and any tool can carry the same warnings and terms that HTCdev shows now.</p>
+
+    <h3>How we can help</h3>
+    <p>If you release a tool or files, we will host them here free of charge, unmodified, with your terms and instructions. We would also be glad to help test them on real phones.</p>
+
+    <p>In 2011 you opened HTCdev and gave customers an official way to unlock their own phones. Thank you for that, and for keeping it running for so many years. Please let it outlast the server.</p>
+
+    <p>Sincerely,</p>
+    <p><strong>Kash Cotton</strong><br />HTCdev Reborn, an unofficial community archive</p>
+
+    <div class="rv-help" id="help">
+    <h3>How you can help</h3>
+    <p>The first two matter most before December 31, 2026.</p>
+    <ol>
+      <li><strong>Save the unlock file for every HTC phone you own.</strong> Do this even if you do not plan to unlock it now. Get your identifier token by following the <a href="/bootloader/unlock-instructions/">unlock instructions</a>, then submit it on <a href="https://www.htcdev.com/bootloader/" target="_blank" rel="noopener">HTC's own site</a>. You may need a free HTCdev account. HTC emails you <code>Unlock_code.bin</code>. Getting the file does not unlock the phone. That only happens if you flash it. Name each file after its phone and keep two copies in different places. HTC does not support every model, including those released after June 2018.</li>
+      <li><strong>Email HTC.</strong> Use the <a href="#email-htc">ready-made message below</a>. One polite message in your own words, naming the phone you own, is worth more than many identical ones.</li>
+      <li><strong>Write to HTC by post.</strong> A paper letter can still make the case after the site closes. Use the <a href="#post-htc">addresses below</a>.</li>
+      <li><strong>Share this page.</strong> Post it where HTC owners, Android developers and phone collectors will see it, and tell friends who still have an HTC phone in a drawer.</li>
+      <li><strong>Save the files your phone needs.</strong> Find your model in the <a href="/devcenter/downloads/">download catalog</a> and keep a copy of its kernel source code and any ROM updates while HTC's server is still up.</li>
+      <li><strong>Look for what is missing.</strong> HTC's reference pages for the Media Link HD, DLNA and device admin APIs are already gone from its server. If you have an old copy of the OpenSense SDK or its documentation, please keep it and <a href="https://kashcotton.com" target="_blank" rel="noopener">tell us</a>.</li>
+      <li><strong>Pass the letter on inside HTC.</strong> If you work there or know someone who does, please get it to the people who run HTCdev or decide what happens to it. Please do not send us keys, internal files or anything else HTC has not released.</li>
+    </ol>
+    <div class="rv-box"><strong>Stay safe:</strong> never post your identifier token, <code>Unlock_code.bin</code>, IMEI or serial number in public. Do not pay anyone who claims to sell official HTC unlock codes. Please be kind to HTC's support staff, who did not make this decision.</div>
+    </div>
+
+    <div class="rv-email" id="email-htc">
+    <h3>Email HTC yourself</h3>
+    <p>Here is a shorter version you can send. Add your name at the end, and change anything you like.</p>
+    <p>Send it to <strong>Webmaster_NA@htc.com</strong>, HTC's address for issues with the HTCdev site. You can also paste it into the chat or email options on <a href="https://www.htc.com/us/contact/support/" target="_blank" rel="noopener">HTC's support page</a>.</p>
+    <p><label for="rv-email-to">To</label>
+    <input type="text" id="rv-email-to" class="nostyle" value="Webmaster_NA@htc.com" /></p>
+    <p><label for="rv-email-subject">Subject</label>
+    <input type="text" id="rv-email-subject" class="nostyle" value="Please release an offline HTC bootloader unlock service" /></p>
+    <p><label for="rv-email-body">Message</label>
+    <textarea aria-label="Device identifier token" id="rv-email-body" rows="24" cols="70">Hello HTC,
+
+HTCdev will close on December 31, 2026. After that, there will be no official way to unlock the bootloader of an HTC phone, because only your server can create the Unlock_code.bin file each phone needs.
+
+Please release an offline unlock service so that owners can still unlock their phones. Any one of these would help:
+
+1. An offline tool that turns an identifier token into an Unlock_code.bin file, for every phone HTCdev supports today.
+2. A final signed unlock file or update for each supported model.
+3. If neither can be ready in time, please keep the token page running until one is.
+
+These phones still work. Unlocking them lets owners run newer community software, use the kernel source code you published, and keep the phones out of the trash.
+
+I am not asking for technical support, warranty coverage, SIM unlocking or support for more models.
+
+Please pass this message to the team responsible for HTCdev, and let me know what HTC decides.
+
+Thank you,
+[Your name]
+[Your country]
+[Your HTC phone, if you have one]
+</textarea></p>
+    <p class="rv-email-actions"><button type="button" id="rv-email-copy">Copy message</button> <a id="rv-email-open" href="mailto:Webmaster_NA@htc.com?subject=Please%20release%20an%20offline%20HTC%20bootloader%20unlock%20service&amp;body=Hello%20HTC%2C%0D%0A%0D%0AHTCdev%20will%20close%20on%20December%2031%2C%202026.%20After%20that%2C%20there%20will%20be%20no%20official%20way%20to%20unlock%20the%20bootloader%20of%20an%20HTC%20phone%2C%20because%20only%20your%20server%20can%20create%20the%20Unlock_code.bin%20file%20each%20phone%20needs.%0D%0A%0D%0APlease%20release%20an%20offline%20unlock%20service%20so%20that%20owners%20can%20still%20unlock%20their%20phones.%20Any%20one%20of%20these%20would%20help%3A%0D%0A%0D%0A1.%20An%20offline%20tool%20that%20turns%20an%20identifier%20token%20into%20an%20Unlock_code.bin%20file%2C%20for%20every%20phone%20HTCdev%20supports%20today.%0D%0A2.%20A%20final%20signed%20unlock%20file%20or%20update%20for%20each%20supported%20model.%0D%0A3.%20If%20neither%20can%20be%20ready%20in%20time%2C%20please%20keep%20the%20token%20page%20running%20until%20one%20is.%0D%0A%0D%0AThese%20phones%20still%20work.%20Unlocking%20them%20lets%20owners%20run%20newer%20community%20software%2C%20use%20the%20kernel%20source%20code%20you%20published%2C%20and%20keep%20the%20phones%20out%20of%20the%20trash.%0D%0A%0D%0AI%20am%20not%20asking%20for%20technical%20support%2C%20warranty%20coverage%2C%20SIM%20unlocking%20or%20support%20for%20more%20models.%0D%0A%0D%0APlease%20pass%20this%20message%20to%20the%20team%20responsible%20for%20HTCdev%2C%20and%20let%20me%20know%20what%20HTC%20decides.%0D%0A%0D%0AThank%20you%2C%0D%0A%5BYour%20name%5D%0D%0A%5BYour%20country%5D%0D%0A%5BYour%20HTC%20phone%2C%20if%20you%20have%20one%5D%0D%0A">Open in email app</a> <span id="rv-email-status" role="status"></span></p>
+    <p>Nothing you type here is sent to or saved by this site.</p>
+    </div>
+
+    <div class="rv-email" id="post-htc">
+    <h3>Send a letter by post</h3>
+    <p>Print the message above, sign it, and send it to the office nearest you. Email HTC as well, because post is unlikely to arrive before December 31.</p>
+    <div class="rv-addresses">
+      <p><strong>Global headquarters</strong><br />HTC Corporation<br />Attn: HTCdev<br />No. 1, Ln. 21, Xinghua Road<br />Taoyuan District, Taoyuan City 330<br />Taiwan</p>
+      <p><strong>United States</strong><br />HTC America, Inc.<br />Attn: HTCdev<br />1625 Shattuck Ave., Suite 300<br />Berkeley, CA 94709<br />USA</p>
+    </div>
+    <p>These addresses come from <a href="https://www.htc.com/us/terms/privacy/" target="_blank" rel="noopener">HTC's privacy policy</a>, checked on December 28, 2026.</p>
+    </div>
+    </div>
+    <script type="text/javascript" src="/assets/js/letter.js"></script>
+    
+      </div>
+      <div class="clear"></div>
+    </div>
+  </div>
+  <div id="footer_container" role="contentinfo"><div id="footer">
+    <a href="/" id="footer_logo" aria-label="HTCdev Reborn home"><span class="rv-footer-sub">REBORN</span></a>
+    <div class="left">
+      Unofficial community archive, not affiliated with HTC. Original content &copy; HTC Corporation.
+      <ul>
+        <li><a href="/legal/terms/">Terms of Use</a></li>
+        <li><a href="/legal/privacy/">Privacy Policy</a></li>
+        <li><a href="/about/">About HTCdev</a></li>
+        <li><a href="/how-it-works/">How It Works</a></li>
+        <li><a href="/open-letter/">Open Letter to HTC</a></li>
+        <li><a href="/community/">Community &amp; Drivers</a></li>
+      </ul>
+    </div>
+    <div class="rv-theme" role="group" aria-label="Color theme"><button type="button" data-theme="auto" aria-pressed="true">Auto</button><button type="button" data-theme="light" aria-pressed="false">Light</button><button type="button" data-theme="dark" aria-pressed="false">Dark</button></div>
+    <div class="right rv-credit"><span id="rv-cd-text">Official htcdev.com closes Dec 31, 2026</span><br />Made by <a href="https://kashcotton.com" target="_blank" rel="noopener">Kash Cotton</a></div>
+    <div class="clear"></div>
+  </div></div>
+<script type="text/javascript" src="/assets/js/reborn.js"></script>
+</body>
+</html>

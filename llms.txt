@@ -1,0 +1,94 @@
+# HTCdev Reborn
+
+> Unofficial, read-only community archive of htcdev.com, HTC's developer site, which HTC scheduled to close on December 31, 2026. It preserves HTC's bootloader unlock guides, OpenSense SDK documentation, Android resources and the Download Center catalog of kernel source code.
+
+HTCdev Reborn is made by Kash Cotton. It is not affiliated with, endorsed by or operated by HTC Corporation. Original HTC content belongs to HTC or its licensors.
+
+## Key facts
+
+- This site cannot unlock a bootloader. Unlock_code.bin files were signed by HTC's servers with a private key that HTC never released. Only an Unlock_code.bin obtained from HTC for that exact device can be flashed with the archived instructions.
+- The token field in the unlock guide only checks the token's format, inside the browser. Nothing is submitted.
+- For devices without a saved Unlock_code.bin, the community page lists third-party S-OFF and unlock methods. These depend on model and firmware, and are not HTC tools.
+- Unlocking or flashing can erase data, void a warranty or permanently damage a device.
+- HTC pages are kept as published. Some instructions, external links and version numbers are out of date.
+- There are no accounts, ads, analytics or trackers.
+
+## Download catalog
+
+- [Download search](https://htcdev-reborn.github.io/devcenter/downloads/): Filter by device, carrier, region, Android version, type or keyword.
+- [Catalog data (JSON)](https://htcdev-reborn.github.io/assets/data/downloads.json): The full catalog as one JSON array, 3,974 rows covering 1,702 unique files and 154 devices.
+
+Prefer the JSON to the search page, which shows 15 rows at a time using JavaScript. Fields in each row:
+
+- `device`, `carrier`, `region`: may be empty or hold several values separated by commas
+- `type`: HTC's release label, such as CRC, MR, RUU or Framework Support Files
+- `kernel`, `android_version`: for example `3.10.49` and `v6.0`
+- `description`: usually the software version number
+- `size_label`: size as HTC displayed it. `size_bytes_est` is an estimate and may be null
+- `filename`, `url`: the file name and its address
+
+The `url` values point to HTC's own server (dl4.htc.com), not to this site. It sends any request that does not come from htcdev.com to HTC's homepage, and may stop working after HTC closes the service. Archiving of all these files is in progress.
+
+## Bootloader
+
+- [Unlock Your HTC Bootloader](https://htcdev-reborn.github.io/bootloader/): HTC's archived bootloader unlock guide: supported devices, risks, warranty effects and where to start.
+- [Unlock HTC Bootloader: Steps 1 to 4](https://htcdev-reborn.github.io/bootloader/unlock-instructions/): Boot an HTC phone into bootloader or download mode, connect it over USB and get the fastboot tool.
+- [Unlock HTC Bootloader: Steps 5 to 7](https://htcdev-reborn.github.io/bootloader/unlock-instructions/page-2/): Run fastboot oem get_identifier_token, copy the identifier token and check its format in your browser.
+- [Unlock HTC Bootloader: Token Submission](https://htcdev-reborn.github.io/bootloader/unlock-instructions/page-3/): HTC's archived token submission page, with a local format checker. HTC's signing service is not available here.
+- [Unlock HTC Bootloader: Flash Unlock_code.bin](https://htcdev-reborn.github.io/bootloader/unlock-instructions/page-4/): Flash a saved Unlock_code.bin with fastboot and confirm the bootloader unlock on your HTC phone.
+- [HTC Bootloader Unlock FAQ](https://htcdev-reborn.github.io/bootloader/faq/): What a bootloader is, why HTC locked it, and answers to common questions about unlocking HTC phones.
+- [HTC Bootloader Unlock Process Overview](https://htcdev-reborn.github.io/bootloader/preview_unlock_process/): A diagram and PDF of the five stages in HTC's official bootloader unlock process.
+- [HTC S-ON, S-OFF, Locked and Unlocked Explained](https://htcdev-reborn.github.io/bootloader/about_unlock_process/): What the UNLOCKED, LOCKED, S-ON and S-OFF labels on the HTC bootloader screen mean for custom ROMs.
+- [HTC ROM Flashing Guide](https://htcdev-reborn.github.io/bootloader/rom_flashing_guide/): HTC's best practices for flashing ROMs and RUUs from a computer or directly from the device.
+- [How to Build an HTC Kernel From Source](https://htcdev-reborn.github.io/bootloader/building_kernels/): Download HTC kernel source, set up a toolchain and build a kernel, using the Droid DNA as an example.
+
+## OpenSense SDK
+
+- [HTC OpenSense SDK](https://htcdev-reborn.github.io/devcenter/opensense-sdk/): Archived documentation for the HTC OpenSense SDK, which gave Android apps access to HTC Sense features.
+- [HTC OpenSense SDK Overview](https://htcdev-reborn.github.io/devcenter/opensense-sdk/opensense-overview/): What the HTC OpenSense SDK offered Android developers and how it connected apps to HTC Sense.
+- [HTC Dual Lens SDK for the One M8 Duo Camera](https://htcdev-reborn.github.io/devcenter/opensense-sdk/htc-dual-lens-api/): How the HTC One (M8) Duo Camera captures depth, with UFocus, Foregrounder and Dimension Plus examples.
+- [HTC Dual Lens SDK Sample Code](https://htcdev-reborn.github.io/devcenter/opensense-sdk/htc-dual-lens-api/sdk-overview-sample-code/): Contents of the HTC Dual Lens SDK and its DimensionPlusDemo and DualLensDemo sample projects.
+- [HTC Bluetooth Low Energy API](https://htcdev-reborn.github.io/devcenter/opensense-sdk/bluetooth-smart/): Overview of Bluetooth Low Energy support on HTC phones and the HTC BLE API.
+- [HTC Fetch Developer Guide](https://htcdev-reborn.github.io/devcenter/opensense-sdk/bluetooth-smart/htc-fetch/): Developer notes for HTC Fetch, a Bluetooth Low Energy tag for finding your phone or belongings.
+- [HTC BLE API and the Android 4.3 BLE API](https://htcdev-reborn.github.io/devcenter/opensense-sdk/bluetooth-smart/htc-ble-api-and-4.3/): How the HTC BLE API relates to the Android 4.3 Bluetooth Low Energy API, with compatibility samples.
+- [HTC BLE API Samples](https://htcdev-reborn.github.io/devcenter/opensense-sdk/bluetooth-smart/ble-additional-samples/): Sample code for the HTC Bluetooth Low Energy API, including the BleActionLog demo.
+- [HTC Bluetooth Low Energy FAQ](https://htcdev-reborn.github.io/devcenter/opensense-sdk/bluetooth-smart/ble-faq/): Which HTC devices support Bluetooth Low Energy, and other answers for BLE developers.
+- [HTC OpenSense Legacy APIs](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/): Index of legacy HTC OpenSense APIs: IR, 3D, Scribe pen, lock screen, common controls and more.
+- [HTC IR API: Consumer Infrared](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/htc-ir-api/): Documentation for the HTC IR API, which let apps use a phone's infrared port as a remote control.
+- [HTC Stereoscopic 3D API for EVO 3D](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/stereoscopic-3d/): How glasses-free 3D works on the HTC EVO 3D and how to use the Stereoscopic 3D API.
+- [HTC Scribe Pen API](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/tablet-pen/): Documentation and samples for the HTC Scribe Pen API: PenMenu, the painting engine and pen events.
+- [HTC Lock Screen API](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/lock-screen/): Documentation for building custom HTC Sense lock screens with the Lock Screen API.
+- [HTC Common Controls](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/common-controls/): HTC Sense interface controls for Android apps, including date and time pickers, list views and TabPlus.
+- [HTC Sound Enhancer API](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/sound-enhancer/): Documentation for adding HTC audio effects to Android apps with the Sound Enhancer API.
+- [HTC Media Link HD API](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/media-link-hd/): Documentation for sending media from an HTC phone to a TV with the Media Link HD API.
+- [HTC Video Call API](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/video-call/): Documentation for developing Android video calling apps with the HTC Video Call API.
+- [HTC OpenSense API Reference](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/api-reference/): Package and class reference for the legacy HTC OpenSense SDK add-on APIs.
+- [HTC OpenSense SDK Release Notes](https://htcdev-reborn.github.io/devcenter/opensense-sdk/legacy-apis/release-notes/): Release history for the legacy HTC OpenSense SDK APIs.
+- [Android SDK QuickGuides From HTC](https://htcdev-reborn.github.io/devcenter/opensense-sdk/android-quickguides/): HTC's early Android SDK setup guide, with command line builds, ADB commands and emulator shortcuts.
+- [HTCpro MDM APIs](https://htcdev-reborn.github.io/devcenter/opensense-sdk/mdm/): Overview of the HTCpro mobile device management APIs, which HTC offered to selected partners.
+
+## Android resources
+
+- [Android and HTC Developer Resources](https://htcdev-reborn.github.io/resources/): Archived HTC developer resources: Android and Windows Phone basics, device frames, partner links and FAQs.
+- [Android Basics From HTC](https://htcdev-reborn.github.io/resources/android-basics/): HTC's introduction to Android development and to setting up an Android development environment.
+- [Android Developer Links](https://htcdev-reborn.github.io/resources/android-links/): HTC's list of external Android developer sites, communities and open source references.
+- [HTC Partner Resource Links](https://htcdev-reborn.github.io/resources/links/): HTC's original list of platform, carrier and chipset developer programs.
+- [Windows Phone Basics From HTC](https://htcdev-reborn.github.io/resources/windows-phone/): HTC's Windows Phone 8 developer page, featuring the HTC 8X and 8S. Recovered from a 2015 capture.
+- [Market Your App: HTC Device Frames](https://htcdev-reborn.github.io/resources/market-your-app/): Windows Phone 8X by HTC device frames for app screenshots. Recovered from a 2016 capture.
+- [HTCdev General FAQs](https://htcdev-reborn.github.io/resources/faq/): Archived answers to general questions about HTCdev, HTC devices and the Developer Center.
+- [HTC Developer Affiliates](https://htcdev-reborn.github.io/resources/affiliates/): Developer programs HTC recommended, including Android Developers, NVIDIA Tegra and Snapdragon.
+
+## About this archive
+
+- [How HTCdev Reborn Works](https://htcdev-reborn.github.io/how-it-works/): What this unofficial archive preserves, how its download catalog works, and why it cannot sign unlock codes.
+- [An Open Letter to HTC About Bootloader Unlocking](https://htcdev-reborn.github.io/open-letter/): A public request to HTC: release an offline bootloader unlock service before HTCdev closes on December 31, 2026.
+- [HTC Drivers, S-OFF and Unlock Resources](https://htcdev-reborn.github.io/community/): HTC USB drivers, ADB and fastboot tools, and community S-OFF and unlock methods by device.
+- [Terms and Non-Affiliation Disclaimer](https://htcdev-reborn.github.io/legal/terms/): HTCdev Reborn is an independent archive and is not affiliated with HTC Corporation. Read the terms of use.
+- [Privacy Policy](https://htcdev-reborn.github.io/legal/privacy/): HTCdev Reborn has no accounts, ads, trackers or analytics. Read the privacy policy.
+
+## Optional
+
+- [HTC Developer Center Archive](https://htcdev-reborn.github.io/devcenter/): Start here for the archived HTC OpenSense SDK, bootloader unlock guides and kernel source code downloads.
+- [About HTCdev](https://htcdev-reborn.github.io/about/): HTC's original description of the HTCdev program and what it offered developers.
+- [HTC Developer Events](https://htcdev-reborn.github.io/events/): The last developer events listed on HTCdev before it closed.
+- [Original HTCdev Terms of Use (2013)](https://htcdev-reborn.github.io/terms/): HTC's original HTCdev website terms of use, dated October 23, 2013, kept for reference.

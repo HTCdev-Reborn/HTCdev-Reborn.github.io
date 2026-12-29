@@ -1,0 +1,358 @@
+
+
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+
+
+	<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'sha256-0JLLbGBOFh4Lg/WIutWyX3nzg5kMPCIdoMXlUk/+1vg=' 'sha256-WIy6hGu2Wy3dyX6Rc9A5CP0ETPsRaPYI3t3gj/R1JgU='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Unlock HTC Bootloader: Steps 1 to 4 | HTCdev Reborn</title>
+<meta name="description" content="Boot an HTC phone into bootloader or download mode, connect it over USB and get the fastboot tool.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HTCdev Reborn">
+<meta property="og:title" content="Unlock HTC Bootloader: Steps 1 to 4 | HTCdev Reborn">
+<meta property="og:description" content="Boot an HTC phone into bootloader or download mode, connect it over USB and get the fastboot tool.">
+<meta property="og:url" content="https://htcdev-reborn.github.io/bootloader/unlock-instructions/">
+<meta property="og:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Unlock HTC Bootloader: Steps 1 to 4 | HTCdev Reborn">
+<meta name="twitter:description" content="Boot an HTC phone into bootloader or download mode, connect it over USB and get the fastboot tool.">
+<meta name="twitter:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://htcdev-reborn.github.io/bootloader/unlock-instructions/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Unlock HTC Bootloader: Steps 1 to 4", "description": "Boot an HTC phone into bootloader or download mode, connect it over USB and get the fastboot tool.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "HTCdev Reborn", "description": "Unofficial community archive of htcdev.com: HTC kernel source code, bootloader unlock guides and OpenSense SDK documentation.", "url": "https://htcdev-reborn.github.io/"}, "url": "https://htcdev-reborn.github.io/bootloader/unlock-instructions/", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://htcdev-reborn.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Unlock Your HTC Bootloader", "item": "https://htcdev-reborn.github.io/bootloader/"}, {"@type": "ListItem", "position": 3, "name": "Unlock HTC Bootloader: Steps 1 to 4", "item": "https://htcdev-reborn.github.io/bootloader/unlock-instructions/"}]}}</script>
+
+	
+<meta name="referrer" content="always">
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+	
+
+
+<link rel="stylesheet" href="/assets/css/global/reset.css">
+<link rel="stylesheet" href="/assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="/assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie8.css" /> <![endif]--> 
+
+<link rel="stylesheet" href="/assets/css/reborn.css">
+<link rel="stylesheet" id="rv-dark" href="/assets/css/dark.css" media="screen and (prefers-color-scheme: dark)">
+<script type="text/javascript" src="/assets/js/theme.js"></script>
+</head>
+
+<body class="en
+
+
+bootloader
+
+
+">
+<a class="rv-skip" href="#main">Skip to main content</a>
+<div class="rv-banner" role="region" aria-label="Open letter to HTC"><strong>HTC is closing HTCdev on December 31, 2026.</strong> <span>Help keep bootloader unlocking possible.</span> <span class="rv-banner-links"><a href="/open-letter/">Read our open letter to HTC</a> <a href="/open-letter/#help">How you can help</a></span></div>
+
+  <div id="container">
+    <div id="nav" role="banner">
+      <div class="rv-logo"><a href="/" aria-label="HTCdev Reborn home"><span>HTCdev</span></a></div><span class="rv-logo-sub">REBORN</span>
+      <button type="button" class="rv-menu" aria-expanded="false">Menu</button>
+      <div class="rv-links" role="navigation" aria-label="Main"><ul>
+        <li><a href="/devcenter/" id="nav_dev_center" aria-label="Developer Center"><span>Developer Center</span></a></li>
+        <li><a href="/resources/" id="nav_quick_start" aria-label="Resources"><span>Resources</span></a></li>
+      </ul></div>
+      <p class="logout">Unofficial community archive <a href="/community/">Community</a><a href="/how-it-works/">How It Works</a></p>
+    </div>
+
+    <div id="main" role="main" tabindex="-1">
+
+      <div id="content_header">
+        <h1>Unlocking Bootloader Instructions</h1>
+        <h3 role="heading" aria-level="2">Take the following steps to Unlock your Device's Bootloader.</h3>
+      </div>
+      <div id="content_divider"></div>
+      <div id="required_resources" class="right">
+        <h2>Required Resources</h2>
+        <p>Please make sure all items are installed and up to date.</p>
+        <h3>Google Android SDK zip:</h3>
+        <a href="http://developer.android.com/sdk/index.html" target="_new" rel="noopener">http://developer.android.com/sdk/index.html</a>
+        <h3>Java Runtime Environment:</h3>
+        <a href="http://java.com" target="_new" rel="noopener">http://java.com</a>
+        <h3>HTC Sync Manager:</h3>
+        <a href="http://www.htc.com/hsm" target="_new" rel="noopener">http://www.htc.com/hsm</a>
+      </div>
+      <div id="content_article" class="step left">
+
+        <ol>
+	
+
+          <li class="first">
+<img src="/images/uploads/bootloader/Unlock_2.png" height="100" width="253" style="border: 0;" alt="Hold Volume Down and press Power" />
+
+<h2>Step 1</h2>
+
+<p class="half">After powering down, press <strong>Volume Down</strong> and while pressing Volume Down, press <strong>Power</strong> holding both buttons to start the device into Bootloader mode (now Download mode for One M9 and newer devices). If you have difficulty, power up normally, go to Settings->Battery and deselect Fast boot. Power down and try again.</p>
+          </li>
+
+
+          <li>
+<img src="/images/uploads/bootloader/Unlock_3b.png" height="109" width="180" style="border: 0;" alt="Fastboot menu with Bootloader highlighted, above Reboot, Reboot Bootloader and Power Down. Volume keys move the selection" />
+
+<h2>Step 2</h2>
+
+<p class="half">Use the <strong>Volume buttons</strong> to select up or down. Highlight <strong>Fastboot</strong> and press the <strong>Power button</strong>.</p>
+
+<p class="half"><strong>NOTE:</strong> All new HTC devices shipped since One M9 support <strong>download</strong> mode instead of bootloader mode for this step. And for select HTC devices with Android Lollipop and all devices that receive Marshmallow, you will need to first <strong>manually enable OEM unlocking in Developer options</strong> in order to allow the bootloader to be unlocked and proceed with the next steps. To access the <strong>OEM unlocking</strong> setting on your device, open the <i>Developer options</i> in the system Settings. On Android 4.2 and higher, the Developer options screen is hidden by default. To make it visible, go to <strong>Settings > About > Software information > More</strong> and tap <strong>Build number</strong> seven times. Return to the Settings screen to find Developer options and check OEM unlocking.</p>
+          </li>
+
+
+
+          <li>
+<img src="/images/uploads/bootloader/Unlock_4.png" height="95" width="264" style="border: 0;" alt="Phone connected to a laptop by USB" />
+
+<h2>Step 3</h2>
+
+<p class="half">Connect the device to the computer via a usb cable</p>
+          </li>
+
+
+
+          <li class="last">
+<div class="sub-step">
+
+<h2>Step 4</h2>
+
+<p>Download the following  fastboot binary for your OS using the following links:</p>
+
+<table cellspacing="1" cellpadding="5" width="100%" align="center" border="0">
+                                              <tbody>
+                                                <tr>
+                                                  <td bgcolor="#eeeeee"><strong><font color="#000000">Platform</font></strong></td>
+                                                  <td bgcolor="#eeeeee"><strong><font color="#000000">Download</font></strong></td>
+                                                  <td bgcolor="#eeeeee"><strong><font color="#000000">Size&nbsp;(bytes)</font></strong></td>
+                                                  <td bgcolor="#eeeeee"><strong><font color="#000000">Checksum</font></strong></td>
+                                                </tr>
+                                                <tr>
+                                                  <td bgcolor="#ffffff">Fastboot binary, Linux<br>
+                                                    (Unzip the file before executing)</td>
+                                                  <td bgcolor="#ffffff"><a href="/images/uploads/fastboot-linux.zip">fastboot</a>&nbsp;</td>
+                                                  <td bgcolor="#ffffff">61887</td>
+                                                  <td bgcolor="#ffffff">ffd3b02cdf9aa7609462e3957663d238</td>
+                                                </tr>
+                                                <tr>
+                                                  <td bgcolor="#ffffff">Fastboot binary, OS X<br>
+                                                    (Unzip the file before executing)</td>
+                                                  <td bgcolor="#ffffff"><a href="/images/uploads/fastboot-mac.zip">fastboot-mac</a>&nbsp;</td>
+                                                  <td bgcolor="#ffffff">59071</td>
+                                                  <td bgcolor="#ffffff">0b3e2a8c5cfeb7c23b362483b93f7dd6</td>
+                                                </tr>
+                                                <tr>
+                                                  <td bgcolor="#ffffff">Fastboot binary, Windows<br>
+                                                    (Unzip the file before executing)</td>
+                                                  <td bgcolor="#ffffff"><a href="/images/uploads/fastboot-win.zip">fastboot-win</a>&nbsp;</td>
+                                                  <td bgcolor="#ffffff">83753</td>
+                                                  <td bgcolor="#ffffff">a90c25141e306b3062dc8e47e14a1005</td>
+                                                </tr>
+                                              </tbody>
+                                          </table>
+
+</div>
+<a href="/bootloader/unlock-instructions/page-2/" class="green-button"><span>Proceed To Step 5</span></a> 
+          </li>
+
+
+
+
+
+	
+        </ol>
+      </div>
+      <div>
+      <div class="clear"></div>
+    </div>
+  </div>
+ 
+
+
+
+    	<div class="clear"></div>
+    </div>
+  </div>
+
+  <div id="footer_container" role="contentinfo"><div id="footer">
+    <a href="/" id="footer_logo" aria-label="HTCdev Reborn home"><span class="rv-footer-sub">REBORN</span></a>
+    <div class="left">
+      Unofficial community archive, not affiliated with HTC. Original content &copy; HTC Corporation.
+      <ul>
+        <li><a href="/legal/terms/">Terms of Use</a></li>
+        <li><a href="/legal/privacy/">Privacy Policy</a></li>
+        <li><a href="/about/">About HTCdev</a></li>
+        <li><a href="/how-it-works/">How It Works</a></li>
+        <li><a href="/open-letter/">Open Letter to HTC</a></li>
+        <li><a href="/community/">Community &amp; Drivers</a></li>
+      </ul>
+    </div>
+    <div class="rv-theme" role="group" aria-label="Color theme"><button type="button" data-theme="auto" aria-pressed="true">Auto</button><button type="button" data-theme="light" aria-pressed="false">Light</button><button type="button" data-theme="dark" aria-pressed="false">Dark</button></div>
+    <div class="right rv-credit"><span id="rv-cd-text">Official htcdev.com closes Dec 31, 2026</span><br />Made by <a href="https://kashcotton.com" target="_blank" rel="noopener">Kash Cotton</a></div>
+    <div class="clear"></div>
+  </div></div>
+<script type="text/javascript" src="/assets/js/vendor/jquery-1.6.2.min.js"></script>
+<script type="text/javascript" src="/assets/js/htc.global.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.ui.button.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.checkbox.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.paginate-dropdown.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.validate.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.placeholder.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.cycle.lite.mod.js"></script>
+<script type="text/javascript" src="/assets/js/fancybox/jquery.fancybox-1.3.4.js"></script>
+<script type="text/javascript" src="/assets/js/jquery.form.js"></script>
+
+<script type="text/javascript">
+
+/**
+ * HTC Developer Center
+ * 
+ * 
+ * @author Andreas Zecher (Fantasy Interactive)
+ * @version 0.1
+ * 
+ * @uses js/jquery-1.5.js
+ * @uses js/plugins/jquery.fi.ui.button.js
+ * @uses js/plugins/jquery.fi.checkbox.js
+ * @uses js/plugins/jquery.cycle.lite.js
+ * 
+ * @method
+ * init()
+ * - Initializes the component 
+ * 
+ */
+
+
+$(function() {
+  
+    // Style checkboxes  
+
+    $('input[type="checkbox"]:not(.nostyle)').checkbox();
+    
+    // Style buttons
+    
+    $('#user_login').button({
+        buttonClass: "green-button-small"
+    });
+    
+    $('.large_form input[type="submit"]').button({
+        buttonClass: "green-button-big"
+    });
+    
+    $('#bootloader_accept_terms_submit').button({
+        buttonClass: "green-button"
+    });
+	
+    // Handle default values and focus state for input fields and textareas
+
+	$('.large_form input, #feedback_form textarea, #bootloader_form textarea, .small_form input, #nav form input, .compact_form input' ).placeholder();
+
+      $('#registration_form').validate(); 
+$('#legal-terms').validate();
+   
+/*    // Show success popup in large forms
+        
+    $('#feedback_form, #login_form, #user_tool_bar, #bootloader_form, #bootloader_accept_terms').validate(  );    
+	
+	$('.trigger-modal').live('click', function(e) {
+		e.preventDefault();
+		$(this).modal();
+	});
+	
+    $('#feedback_form, #registration_form, #bootloader_form').submit( function(e) {
+      e.preventDefault();
+      $('#feedback_form, #registration_form').confirmationPopup();            
+    });
+*/
+              
+// Handle thumbnail navigation in homepage marquee
+    $('#homepage_marquee_nav li').click(function(e) {
+      e.preventDefault();
+ if(!$(this).hasClass('active')) {
+      $('.homepage_marquee').fadeOut(200);
+     var classname = $(this).attr('class');
+     $('.homepage_marquee.' + classname).delay(200).fadeIn(200); 
+     $(this).siblings().removeClass('active');    
+     $(this).addClass('active');
+}
+    });   
+
+ 
+    // Handle cycling of events panel
+    
+    $('.events').cycle({ 
+        fx:    'fade', 
+        timeout: 6000,
+        speed:  900,
+        sync:   0,
+        pause:  0
+     });
+    
+     // Style country select dropdown in user registration form
+
+     $('#registration_country').paginateDropDown();
+
+     $('#registration_email').bind('change', function(e) {
+       var disposable_email_error_div = $('#disposable-email-error');
+       var email_field = $('#registration_email');
+       var current_email_value = $.trim(email_field.val());
+       if(current_email_value) {
+         $.ajax({
+           url: '/_register_email_check.php',
+           type: 'POST',
+           data: 'email=' + current_email_value,
+           dataType: 'json',
+           success: function(data, statusCode, xhr) {
+             if(data.success) {
+               email_field.addClass('valid');
+               email_field.removeClass('invalid');
+               disposable_email_error_div.text('');
+             } else {
+               email_field.addClass('invalid');
+               email_field.removeClass('valid');
+               disposable_email_error_div.text('Sorry, email addresses from that domain are not allowed.');
+             }
+           },
+           error: function() {
+             disposable_email_error_div.text('An error occured. Please try again.');
+           }
+         });
+       }
+     });
+});
+
+</script>
+
+
+
+
+
+<script type="text/javascript">
+	jQuery(document).ready(function() {
+		$("a#license-form").fancybox(
+			{
+			'width'		: 525,
+			'height'	: 525,
+			'padding'	: 0,
+			'type'		:'iframe',
+			'scrolling'	:'auto'
+			}
+		);
+	});
+
+</script>
+
+
+<script type="text/javascript" src="/assets/js/unlock-token.js"></script>
+<script type="text/javascript" src="/assets/js/reborn.js"></script>
+</body>
+</html>

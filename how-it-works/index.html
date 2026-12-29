@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>How HTCdev Reborn Works</title>
+<meta name="description" content="What this unofficial archive preserves, how its download catalog works, and why it cannot sign unlock codes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HTCdev Reborn">
+<meta property="og:title" content="How HTCdev Reborn Works">
+<meta property="og:description" content="What this unofficial archive preserves, how its download catalog works, and why it cannot sign unlock codes.">
+<meta property="og:url" content="https://htcdev-reborn.github.io/how-it-works/">
+<meta property="og:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How HTCdev Reborn Works">
+<meta name="twitter:description" content="What this unofficial archive preserves, how its download catalog works, and why it cannot sign unlock codes.">
+<meta name="twitter:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://htcdev-reborn.github.io/how-it-works/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "How HTCdev Reborn Works", "description": "What this unofficial archive preserves, how its download catalog works, and why it cannot sign unlock codes.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "HTCdev Reborn", "description": "Unofficial community archive of htcdev.com: HTC kernel source code, bootloader unlock guides and OpenSense SDK documentation.", "url": "https://htcdev-reborn.github.io/"}, "url": "https://htcdev-reborn.github.io/how-it-works/", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://htcdev-reborn.github.io/"}, {"@type": "ListItem", "position": 2, "name": "How HTCdev Reborn Works", "item": "https://htcdev-reborn.github.io/how-it-works/"}]}}</script>
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<link rel="stylesheet" href="/assets/css/global/reset.css">
+<link rel="stylesheet" href="/assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="/assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie8.css" /> <![endif]-->
+<link rel="stylesheet" href="/assets/css/reborn.css">
+<link rel="stylesheet" id="rv-dark" href="/assets/css/dark.css" media="screen and (prefers-color-scheme: dark)">
+<script type="text/javascript" src="/assets/js/theme.js"></script>
+</head>
+<body class="en rv-static">
+<a class="rv-skip" href="#main">Skip to main content</a>
+<div class="rv-banner" role="region" aria-label="Open letter to HTC"><strong>HTC is closing HTCdev on December 31, 2026.</strong> <span>Help keep bootloader unlocking possible.</span> <span class="rv-banner-links"><a href="/open-letter/">Read our open letter to HTC</a> <a href="/open-letter/#help">How you can help</a></span></div>
+  <div id="container">
+    <div id="nav" role="banner">
+      <div class="rv-logo"><a href="/" aria-label="HTCdev Reborn home"><span>HTCdev</span></a></div><span class="rv-logo-sub">REBORN</span>
+      <button type="button" class="rv-menu" aria-expanded="false">Menu</button>
+      <div class="rv-links" role="navigation" aria-label="Main"><ul>
+        <li><a href="/devcenter/" id="nav_dev_center" aria-label="Developer Center"><span>Developer Center</span></a></li>
+        <li><a href="/resources/" id="nav_quick_start" aria-label="Resources"><span>Resources</span></a></li>
+      </ul></div>
+      <p class="logout">Unofficial community archive <a href="/community/">Community</a><a href="/how-it-works/">How It Works</a></p>
+    </div>
+    <div id="main" role="main" tabindex="-1">
+      <div id="content_header"><h1>How HTCdev Reborn Works</h1></div>
+      <div id="content_divider"></div>
+      <div class="rv-body">
+
+    <p><strong>HTCdev Reborn</strong> is an independent community preservation mirror created before the scheduled December 31, 2026 shutdown of <code>htcdev.com</code>. Its goal is to keep HTC's public developer documentation, OpenSense SDK pages, and kernel/firmware download catalog readable and verifiable for enthusiasts, developers, and collectors.</p>
+
+    <h3 role="heading" aria-level="2">How the Website Archive Works</h3>
+    <ul>
+      <li><strong>Static, self-hosted mirror:</strong> All pages, stylesheets, sprites, images, and legacy jQuery 1.6.2 / jQuery UI 1.8.16 scripts are stored locally with zero external runtime dependencies.</li>
+      <li><strong>Legacy browser support:</strong> All archive enhancements (including the offline Download Center filter and token format checker) are written in plain ES3 JavaScript and standard HTML tables so the site works in both modern browsers and older browsers (IE8+, legacy Firefox/Safari, old Android browsers).</li>
+      <li><strong>Read-only &amp; account-free:</strong> No login or account registration is needed to browse any preserved page.</li>
+    </ul>
+
+    <h3>How the Downloads Catalog Works</h3>
+    <ul>
+      <li><strong>Complete Download Center index:</strong> The <a href="/devcenter/downloads/">Downloads</a> page loads a local JSON index of <strong>3,974 entries</strong> (covering <strong>1,702 unique files</strong> across 155 HTC devices) scraped from HTCdev's Download Center, preserving original filenames, device names, carriers, regions, kernel versions, Android versions, and sizes.</li>
+      <li><strong>Filtering &amp; search:</strong> Selecting Device, Carrier, Region, Android Version, or typing in the Filter box searches the local index directly in your browser without requiring a backend database.</li>
+      <li><strong>Where the downloads go:</strong> For now, the download buttons open HTC's own site. We are actively archiving every file in the catalog, and that work is still in progress.</li>
+      <li><strong>File verification:</strong> Archived binary copies are downloaded with HTTP-Range resume, checked against HTML error redirects, and hashed with <strong>SHA-256</strong> checksums recorded in a verification manifest.</li>
+      <li><strong>Missing or dead links:</strong> A small number of legacy HTCdev entries already returned HTTP 404 on HTC's servers prior to archiving. Missing files are logged honestly rather than replaced with unverified substitutes.</li>
+    </ul>
+
+    <h3>Bootloader Unlocking Scope (Important)</h3>
+    <div class="rv-box">
+      HTC's official bootloader unlock flow relied on HTC's backend server signing each device's identifier token with <strong>HTC's private RSA key</strong> to generate <code>Unlock_code.bin</code>. That private key never leaves HTC's servers and cannot be copied or replicated by any mirror.
+      <br /><br />
+      HTCdev Reborn preserves all 4 official unlock instruction pages, workflow PDFs, screenshots, and a local token-format checker. If you physically own HTC devices, save their <code>Unlock_code.bin</code> from official HTCdev before shutdown; after shutdown, see <a href="/community/">Community &amp; Drivers</a> for historical device-specific S-OFF documentation.
+      <br /><br />
+      We have asked HTC to release an offline unlock service. Read our <a href="/open-letter/">open letter to HTC</a>.
+    </div>
+    
+      </div>
+      <div class="clear"></div>
+    </div>
+  </div>
+  <div id="footer_container" role="contentinfo"><div id="footer">
+    <a href="/" id="footer_logo" aria-label="HTCdev Reborn home"><span class="rv-footer-sub">REBORN</span></a>
+    <div class="left">
+      Unofficial community archive, not affiliated with HTC. Original content &copy; HTC Corporation.
+      <ul>
+        <li><a href="/legal/terms/">Terms of Use</a></li>
+        <li><a href="/legal/privacy/">Privacy Policy</a></li>
+        <li><a href="/about/">About HTCdev</a></li>
+        <li><a href="/how-it-works/">How It Works</a></li>
+        <li><a href="/open-letter/">Open Letter to HTC</a></li>
+        <li><a href="/community/">Community &amp; Drivers</a></li>
+      </ul>
+    </div>
+    <div class="rv-theme" role="group" aria-label="Color theme"><button type="button" data-theme="auto" aria-pressed="true">Auto</button><button type="button" data-theme="light" aria-pressed="false">Light</button><button type="button" data-theme="dark" aria-pressed="false">Dark</button></div>
+    <div class="right rv-credit"><span id="rv-cd-text">Official htcdev.com closes Dec 31, 2026</span><br />Made by <a href="https://kashcotton.com" target="_blank" rel="noopener">Kash Cotton</a></div>
+    <div class="clear"></div>
+  </div></div>
+<script type="text/javascript" src="/assets/js/reborn.js"></script>
+</body>
+</html>

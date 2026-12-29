@@ -1,0 +1,339 @@
+
+
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+
+
+	<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'sha256-0JLLbGBOFh4Lg/WIutWyX3nzg5kMPCIdoMXlUk/+1vg='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Windows Phone Basics From HTC | HTCdev Reborn</title>
+<meta name="description" content="HTC&#x27;s Windows Phone 8 developer page, featuring the HTC 8X and 8S. Recovered from a 2015 capture.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HTCdev Reborn">
+<meta property="og:title" content="Windows Phone Basics From HTC | HTCdev Reborn">
+<meta property="og:description" content="HTC&#x27;s Windows Phone 8 developer page, featuring the HTC 8X and 8S. Recovered from a 2015 capture.">
+<meta property="og:url" content="https://htcdev-reborn.github.io/resources/windows-phone/">
+<meta property="og:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Windows Phone Basics From HTC | HTCdev Reborn">
+<meta name="twitter:description" content="HTC&#x27;s Windows Phone 8 developer page, featuring the HTC 8X and 8S. Recovered from a 2015 capture.">
+<meta name="twitter:image" content="https://htcdev-reborn.github.io/assets/img/og-preview.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://htcdev-reborn.github.io/resources/windows-phone/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Windows Phone Basics From HTC", "description": "HTC's Windows Phone 8 developer page, featuring the HTC 8X and 8S. Recovered from a 2015 capture.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "HTCdev Reborn", "description": "Unofficial community archive of htcdev.com: HTC kernel source code, bootloader unlock guides and OpenSense SDK documentation.", "url": "https://htcdev-reborn.github.io/"}, "url": "https://htcdev-reborn.github.io/resources/windows-phone/", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://htcdev-reborn.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Android and HTC Developer Resources", "item": "https://htcdev-reborn.github.io/resources/"}, {"@type": "ListItem", "position": 3, "name": "Windows Phone Basics From HTC", "item": "https://htcdev-reborn.github.io/resources/windows-phone/"}]}}</script>
+
+	
+
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+	
+
+
+<link rel="stylesheet" href="/assets/css/global/reset.css">
+<link rel="stylesheet" href="/assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="/assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="/assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="/assets/css/global/ie8.css" /> <![endif]--> 
+
+<link rel="stylesheet" href="/assets/css/reborn.css">
+<link rel="stylesheet" id="rv-dark" href="/assets/css/dark.css" media="screen and (prefers-color-scheme: dark)">
+<script type="text/javascript" src="/assets/js/theme.js"></script>
+</head>
+
+<body class="en
+
+
+windows
+
+
+">
+<a class="rv-skip" href="#main">Skip to main content</a>
+<div class="rv-banner" role="region" aria-label="Open letter to HTC"><strong>HTC is closing HTCdev on December 31, 2026.</strong> <span>Help keep bootloader unlocking possible.</span> <span class="rv-banner-links"><a href="/open-letter/">Read our open letter to HTC</a> <a href="/open-letter/#help">How you can help</a></span></div>
+
+  <div id="container">
+    <div id="nav" role="banner">
+      <div class="rv-logo"><a href="/" aria-label="HTCdev Reborn home"><span>HTCdev</span></a></div><span class="rv-logo-sub">REBORN</span>
+      <button type="button" class="rv-menu" aria-expanded="false">Menu</button>
+      <div class="rv-links" role="navigation" aria-label="Main"><ul>
+        <li><a href="/devcenter/" id="nav_dev_center" aria-label="Developer Center"><span>Developer Center</span></a></li>
+        <li><a href="/resources/" id="nav_quick_start" aria-label="Resources"><span>Resources</span></a></li>
+      </ul></div>
+      <p class="logout">Unofficial community archive <a href="/community/">Community</a><a href="/how-it-works/">How It Works</a></p>
+    </div>
+
+    <div id="main" role="main" tabindex="-1">
+
+      <div id="content_header">
+
+
+        <h1>Windows Phone® Basics</h1>
+
+      </div>
+      
+      <div id="content_divider"></div>      
+      <div id="content_container">
+
+        <div id="side_navigation_container"><button type="button" class="rv-section" aria-expanded="false">In this section</button>
+          <div id="side_navigation_border_top"></div>
+            <div id="side_navigation" role="navigation" aria-label="Section">
+
+<!-- Resources -->
+              <h2><a href="/resources/">Resources</a></h2>
+              <ul>
+
+                <li><a  class="navandroid-basics" href="/resources/android-basics/">Android Basics</a></li>
+
+
+                <li><a  class="navandroid-links" href="/resources/android-links/">Android Resource Links</a></li>
+
+
+                <li><a  class="navwindows-phone" href="/resources/windows-phone/" aria-current="page">Windows Phone® Basics</a></li>
+
+
+                <li><a  class="navmarket-your-app" href="/resources/market-your-app/">Market Your App</a></li>
+
+
+                <li><a  class="navfaq" href="/resources/faq/">General FAQs</a></li>
+
+
+                <li><a  class="navaffiliates" href="/resources/affiliates/">Affiliates</a></li>
+                <li><a class="navlinks" href="/resources/links/">Partner Resource Links</a></li>
+
+
+              </ul>
+
+
+
+            </div>
+          <div id="side_navigation_border_bottom"></div>
+        </div>
+
+        <div id="content_article" class="wider">
+
+
+<h2>Create great apps.</h2>
+
+<p><img src="/images/uploads/resources/HTCHomepageHero.png" height="370" width="650" style="border: 0;" alt="HTC 8X phones in blue, black, red and yellow" /></p>
+
+<p>
+<a href="http://www.windowsphone.com/">Windows Phone 8</a> is the mobile platform from Microsoft that is cross functional with Windows 8.
+It is built on top of Windows NT kernel and shares the file system, media foundation, device drivers, 
+and parts of the security model with Windows 8. Developers who are working on Windows 8, will be able to easily move their apps to the phone platform. Likewise, those who have already developed apps for Windows Phone 7, will be able to easily move their apps to Windows Phone 8 and Windows 8. 
+</p>
+
+<!-- <p>
+Windows Phone 8 includes the following key features and enhancements:
+</p>
+<ul>
+<li>Multi-core processor support, up to 64 cores</li>
+<li>Native code support, full C, C++ support</li>
+<li>Multi-tasking enhancements</li>
+<li>Multi-resolution support</li>
+<li>NFC, Wallet Hub, in-app purchase</li>
+<li>BYOD - device encryption, better security, remote management, company hub and apps</li>
+<li>Speech recognition, integrated VoIP</li>
+<li>Support wireless updates at least 18 months from device launch date, with developer early access. </li>
+<li>Windows Phone Store supports 50 languages and 180 countries</li>
+<li>Windows Phone 8 SDK and Visual Studio based development tools</li>
+</ul> -->
+
+<p>
+The <a href="http://dev.windowsphone.com/">Windows Phone Dev Center</a> has everything you need to get started creating great apps and submit them to the Windows Phone Store.</p>
+
+<!-- <h3><b>Getting Started</b></h3>
+<ul>
+<li>Get familiar with the Windows 8 operating system, download the <a href="http://windows.microsoft.com/en-US/windows-8/release-preview">Windows 8 Release Preview</a>;
+or download the <a href="http://msdn.microsoft.com/en-us/windows/apps/br229516.aspx">Windows 8 RTM </a> if you are an MSDN subscriber.</li>
+<li><a href="http://create.msdn.com/en-us/home/membership">Register</a> with the Windows Phone Dev Center by creating a developer account.</li>
+<li>Learn to build <a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop">Windows Phone Apps</a> and access the Windows Phone Dev Center for the latest free tools, community support, and educational resources.</li>
+<li>Already a mobile application developer on other platforms? Learn how to ramp up quickly on the Windows Phone development platform with the <a href="http://windowsphone.interoperabilitybridges.com/">Windows Phone Interoperability Guide</a>.</li>
+<li>Already built a mobile application for an earlier version of Windows Phone? Learn how to <a href="http://windowsteamblog.com/windows_phone/b/wpdev/archive/2012/09/12/future-proofing-your-apps.aspx">future proof your app</a> and ensure it works great on Windows Phone 8.</li>
+<li>Stay tuned for the official release of Windows Phone 8 SDK and related tools</li>
+</ul> 
+-->
+
+<h3><b>Learn More</b></h3>
+<ul>
+<li>Microsoft <a href="http://msdn.microsoft.com/windows/apps">Windows 8 developer resources</a>.</li>
+<li><a href="http://blogs.msdn.com/b/windowsappdev/">Windows 8 app developer blog</a>: provides practical techniques, tips, and tricks to help in the design of your Windows 8 app interface by guiding you through the design language.</li>
+<li>Windows Phone <a href="http://dev.windowsphone.com/community">developer community</a>.</li>
+</ul>
+
+<h3><b>HTC Featured Windows Phone 8 series devices:</b></h3>
+<ul>
+<li>HTC <a href="http://www.htc.com/us/smartphones/htc-wp-8x/">Windows Phone 8X</a></li>
+<li>HTC <a href="http://www.htc.com/us/smartphones/htc-wp-8s/">Windows Phone 8S</a></li>
+</ul>
+
+<p>&nbsp;</p>
+
+
+        </div>
+      </div>
+
+
+
+    	<div class="clear"></div>
+    </div>
+  </div>
+
+  <div id="footer_container" role="contentinfo"><div id="footer">
+    <a href="/" id="footer_logo" aria-label="HTCdev Reborn home"><span class="rv-footer-sub">REBORN</span></a>
+    <div class="left">
+      Unofficial community archive, not affiliated with HTC. Original content &copy; HTC Corporation.
+      <ul>
+        <li><a href="/legal/terms/">Terms of Use</a></li>
+        <li><a href="/legal/privacy/">Privacy Policy</a></li>
+        <li><a href="/about/">About HTCdev</a></li>
+        <li><a href="/how-it-works/">How It Works</a></li>
+        <li><a href="/open-letter/">Open Letter to HTC</a></li>
+        <li><a href="/community/">Community &amp; Drivers</a></li>
+      </ul>
+    </div>
+    <div class="rv-theme" role="group" aria-label="Color theme"><button type="button" data-theme="auto" aria-pressed="true">Auto</button><button type="button" data-theme="light" aria-pressed="false">Light</button><button type="button" data-theme="dark" aria-pressed="false">Dark</button></div>
+    <div class="right rv-credit"><span id="rv-cd-text">Official htcdev.com closes Dec 31, 2026</span><br />Made by <a href="https://kashcotton.com" target="_blank" rel="noopener">Kash Cotton</a></div>
+    <div class="clear"></div>
+  </div></div>
+<script type="text/javascript" src="/assets/js/libs/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/assets/js/htc.global.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.ui.button.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.checkbox.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.paginate-dropdown.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.validate.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.fi.placeholder.js"></script>
+<script type="text/javascript" src="/assets/js/plugins/jquery.cycle.lite.mod.js"></script>
+<script type="text/javascript" src="/assets/js/fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+
+<script type="text/javascript">
+
+/**
+ * HTC Developer Center
+ * 
+ * 
+ * @author Andreas Zecher (Fantasy Interactive)
+ * @version 0.1
+ * 
+ * @uses js/jquery-1.5.js
+ * @uses js/plugins/jquery.fi.ui.button.js
+ * @uses js/plugins/jquery.fi.checkbox.js
+ * @uses js/plugins/jquery.cycle.lite.js
+ * 
+ * @method
+ * init()
+ * - Initializes the component 
+ * 
+ */
+
+
+$(function() {
+  
+    // Style checkboxes  
+
+    $('input[type="checkbox"]:not(.nostyle)').checkbox();
+    
+    // Style buttons
+    
+    $('#user_login').button({
+        buttonClass: "green-button-small"
+    });
+    
+    $('.large_form input[type="submit"]').button({
+        buttonClass: "green-button-big"
+    });
+    
+    $('#bootloader_accept_terms_submit').button({
+        buttonClass: "green-button"
+    });
+	
+    // Handle default values and focus state for input fields and textareas
+
+	$('.large_form input, #feedback_form textarea, #bootloader_form textarea, .small_form input, #nav form input, .compact_form input' ).placeholder();
+
+      $('#registration_form').validate(); 
+$('#legal-terms').validate();
+   
+/*    // Show success popup in large forms
+        
+    $('#feedback_form, #login_form, #user_tool_bar, #bootloader_form, #bootloader_accept_terms').validate(  );    
+	
+	$('.trigger-modal').live('click', function(e) {
+		e.preventDefault();
+		$(this).modal();
+	});
+	
+    $('#feedback_form, #registration_form, #bootloader_form').submit( function(e) {
+      e.preventDefault();
+      $('#feedback_form, #registration_form').confirmationPopup();            
+    });
+*/
+              
+// Handle thumbnail navigation in homepage marquee
+    $('#homepage_marquee_nav li').click(function(e) {
+      e.preventDefault();
+ if(!$(this).hasClass('active')) {
+      $('.homepage_marquee').fadeOut(200);
+     var classname = $(this).attr('class');
+     $('.homepage_marquee.' + classname).delay(200).fadeIn(200); 
+     $(this).siblings().removeClass('active');    
+     $(this).addClass('active');
+}
+    });   
+
+ 
+    // Handle cycling of events panel
+    
+    $('.events').cycle({ 
+        fx:    'fade', 
+        timeout: 6000,
+        speed:  900,
+        sync:   0,
+        pause:  0
+     });
+    
+     // Style country select dropdown in user registration form
+
+     $('#registration_country').paginateDropDown();
+
+     $('#registration_email').bind('change', function(e) {
+       var disposable_email_error_div = $('#disposable-email-error');
+       var email_field = $('#registration_email');
+       var current_email_value = $.trim(email_field.val());
+       if(current_email_value) {
+         $.ajax({
+           url: '/_register_email_check.php',
+           type: 'POST',
+           data: 'email=' + current_email_value,
+           dataType: 'json',
+           success: function(data, statusCode, xhr) {
+             if(data.success) {
+               email_field.addClass('valid');
+               email_field.removeClass('invalid');
+               disposable_email_error_div.text('');
+             } else {
+               email_field.addClass('invalid');
+               email_field.removeClass('valid');
+               disposable_email_error_div.text('Sorry, email addresses from that domain are not allowed.');
+             }
+           },
+           error: function() {
+             disposable_email_error_div.text('An error occured. Please try again.');
+           }
+         });
+       }
+     });
+});
+
+</script>
+
+
+
+<script type="text/javascript" src="/assets/js/reborn.js"></script>
+</body>
+</html>
