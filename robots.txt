@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://htcdev-reborn.github.io/sitemap.xml
+Sitemap: https://htcdev-reborn.pages.dev/sitemap.xml
