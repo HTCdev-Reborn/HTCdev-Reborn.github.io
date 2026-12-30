@@ -81,6 +81,7 @@ The `url` values point to HTC's own server (dl4.htc.com), not to this site. It s
 ## About this archive
 
 - [How HTCdev Reborn Works](https://htcdev-reborn.pages.dev/how-it-works/): What this unofficial archive preserves, how its download catalog works, and why it cannot sign unlock codes.
+- [Archive Status and Upload Log](https://htcdev-reborn.pages.dev/status/): Live progress of the HTCdev Reborn file archive: what is uploaded to Internet Archive, what is left, and the latest files.
 - [An Open Letter to HTC About Bootloader Unlocking](https://htcdev-reborn.pages.dev/open-letter/): A public request to HTC: release an offline bootloader unlock service before HTCdev closes on December 31, 2026.
 - [HTC Drivers, S-OFF and Unlock Resources](https://htcdev-reborn.pages.dev/community/): HTC USB drivers, ADB and fastboot tools, and community S-OFF and unlock methods by device.
 - [Terms and Non-Affiliation Disclaimer](https://htcdev-reborn.pages.dev/legal/terms/): HTCdev Reborn is an independent archive and is not affiliated with HTC Corporation. Read the terms of use.
