@@ -17,6 +17,7 @@ HTCdev Reborn is made by Kash Cotton. It is not affiliated with, endorsed by or 
 
 - [Download search](https://htcdev-reborn.pages.dev/devcenter/downloads/): Filter by device, carrier, region, Android version, type or keyword.
 - [Catalog data (JSON)](https://htcdev-reborn.pages.dev/assets/data/downloads.json): The full catalog as one JSON array, 3,974 rows covering 1,702 unique files and 154 devices.
+- [Files by device](https://htcdev-reborn.pages.dev/devcenter/downloads/devices/): One plain HTML page per device, with every file HTC listed for it.
 
 Prefer the JSON to the search page, which shows 15 rows at a time using JavaScript. Fields in each row:
 
