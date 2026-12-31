@@ -1,0 +1,91 @@
+name: Watch htcdev.com
+
+on:
+  schedule:
+    - cron: "3-59/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      site:
+        description: Address to check
+        default: https://www.htcdev.com
+      dry_run:
+        description: Report the result without changing the site
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SITE: ${{ inputs.site || 'https://www.htcdev.com' }}
+      DRY_RUN: ${{ inputs.dry_run || false }}
+      GH_TOKEN: ${{ github.token }}
+      FEED: https://htcdev-reborn-status.kashccotton.workers.dev/
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: closed.json
+          sparse-checkout-cone-mode: false
+      - name: Check
+        run: |
+          AGENT="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36"
+
+          state() {
+            local page code blocked=""
+            for page in / /bootloader/; do
+              code=$(curl -sL -m 25 -A "$AGENT" -o "$RUNNER_TEMP/page" -w '%{http_code}' "$SITE$page") || code=000
+              if [ "$code" = 200 ] && grep -q 'id="footer_container"' "$RUNNER_TEMP/page"; then echo up; return; fi
+              case "$code" in 403|429) blocked=1 ;; esac
+              rm -f "$RUNNER_TEMP/page"
+            done
+            if [ -n "$blocked" ]; then echo unknown; return; fi
+            if curl -sf -m 15 -o /dev/null https://example.com/ && curl -sf -m 15 -o /dev/null https://www.wikipedia.org/; then echo down; else echo unknown; fi
+          }
+
+          save() {
+            if [ "$DRY_RUN" = true ]; then echo "Dry run: would save $1"; return; fi
+            printf '%s\n' "$1" > closed.json
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add closed.json
+            git commit -q -m "$2"
+            git push -q || { git pull -q --rebase && git push -q; }
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+            echo "$2"
+          }
+
+          was=$(sed -n 's/.*"offline": *"\([^"]*\)".*/\1/p' closed.json)
+          now=$(state)
+          echo "Site: $now. Marked offline: ${was:-no}"
+
+          if [ "$now" = up ]; then
+            if [ -n "$was" ]; then save '{"offline": null}' "htcdev.com is back online"; fi
+            exit 0
+          fi
+          if [ "$now" = unknown ] || [ -n "$was" ]; then exit 0; fi
+
+          first=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          for try in 2 3; do
+            sleep 60
+            now=$(state)
+            echo "Check $try: $now"
+            if [ "$now" != down ]; then exit 0; fi
+          done
+
+          for try in 1 2 3 4 5; do
+            second=$(curl -sf -m 15 "$FEED" | jq -r 'if (now - .time) > 900 or (has("htcdev") | not) then "none" elif .htcdev then "up" else "down" end') || second=none
+            echo "Second location: $second"
+            if [ "$second" != up ]; then break; fi
+            if [ "$try" = 5 ]; then echo "Still online from the second location. Not changing anything."; exit 0; fi
+            sleep 90
+          done
+          save "{\"offline\": \"$first\"}" "htcdev.com went offline"
