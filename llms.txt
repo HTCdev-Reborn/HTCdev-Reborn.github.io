@@ -13,13 +13,26 @@ HTCdev Reborn is made by Kash Cotton. It is not affiliated with, endorsed by or 
 - HTC pages are kept as published. Some instructions, external links and version numbers are out of date.
 - There are no accounts, ads, analytics or trackers.
 
+## Common questions
+
+- **Is HTCdev shut down?** HTC scheduled HTCdev (htcdev.com), its developer site, to close on December 31, 2026. HTCdev Reborn is an unofficial archive that keeps its guides, SDK documentation and downloads available. It is not run by or affiliated with HTC.
+- **Where can I download HTC kernel source code now?** From the list of HTC devices on this site. Choose a phone to see its kernel source files, with carriers, regions, Android versions, software versions and SHA-256 checksums. You can also search every file. Downloads are free and need no account.
+- **Can I still unlock an HTC bootloader after HTCdev closes?** Yes, if you already have the Unlock_code.bin file HTC emailed you for that exact phone. Follow the flashing instructions. Without that file, HTC's official method no longer works once its server is offline. Some models have third-party S-OFF and unlock methods, which depend on the model and firmware.
+- **Can HTCdev Reborn create an Unlock_code.bin file?** No. Only HTC's server can create that file, because it signs each one with a private key HTC has never released. Be careful of anyone who claims to sell official HTC unlock codes. We have asked HTC to release an offline unlock tool.
+- **Will an Unlock_code.bin file from one phone work on another?** No. Each file is made for one phone, from that phone's own identifier token. Never post your token or Unlock_code.bin publicly.
+- **How much of HTC's download catalog was saved?** We saved 1,689 of the 1,702 files in the catalog. HTC's server no longer had nine kernel source packages, and four catalog entries never named a file. The missing files are listed here, in case you have a copy.
+- **Does the archive include RUUs or stock ROMs?** Only a few. HTC's developer catalog was almost entirely kernel source code, which is used to build a kernel and is not a ready-to-flash ROM. Files marked RUU, Stock UI or Framework can be found with the file search.
+- **How do I know a download is complete and unchanged?** Compare its SHA-256 checksum with the one shown under the file on its device page. Each device page has the command for Windows, Mac and Linux.
+- **Is the HTC OpenSense SDK documentation still available?** Yes. The archive has the OpenSense SDK guides and the API reference. Some reference pages, including Media Link HD and DLNA, were already gone from HTC's server.
+- **Who runs HTCdev Reborn?** Kash Cotton runs it as an unofficial community project. The code is on GitHub. Original HTC content belongs to HTC or its licensors.
+
 ## Download catalog
 
 - [Download search](https://htcdev-reborn.pages.dev/devcenter/downloads/): Filter by device, carrier, region, Android version, type or keyword.
 - [Catalog data (JSON)](https://htcdev-reborn.pages.dev/assets/data/downloads.json): The full catalog as one JSON array, 3,974 rows covering 1,702 unique files and 154 devices.
-- [Files by device](https://htcdev-reborn.pages.dev/devcenter/downloads/devices/): One plain HTML page per device, with every file HTC listed for it.
+- [Files by device](https://htcdev-reborn.pages.dev/devcenter/downloads/devices/): One plain HTML page per device, with every file HTC listed for it. Addresses follow the device name, for example https://htcdev-reborn.pages.dev/devcenter/downloads/one-m8/ or https://htcdev-reborn.pages.dev/devcenter/downloads/desire-hd/. Start here for a question about one phone.
 
-Prefer the JSON to the search page, which shows 15 rows at a time using JavaScript. Fields in each row:
+For the full catalog, prefer the JSON (about 2 MB) to the search page, which shows 15 rows at a time using JavaScript. Fields in each row:
 
 - `device`, `carrier`, `region`: may be empty or hold several values separated by commas
 - `type`: HTC's release label, such as CRC, MR, RUU or Framework Support Files
@@ -85,6 +98,7 @@ To download a file, take its `drive` value and open `https://drive.google.com/uc
 
 ## About this archive
 
+- [HTCdev Shutdown: Questions and Answers](https://htcdev-reborn.pages.dev/questions/): Is HTCdev shut down? Where to download HTC kernel source code, and whether you can still unlock an HTC bootloader without HTC's server.
 - [How HTCdev Reborn Works](https://htcdev-reborn.pages.dev/how-it-works/): What this unofficial archive preserves, how its download catalog works, and why it cannot sign unlock codes.
 - [Archive Status and Upload Log](https://htcdev-reborn.pages.dev/status/): Live progress of the HTCdev Reborn file archive: what is uploaded to Internet Archive, what is left, and the latest files.
 - [An Open Letter to HTC About Bootloader Unlocking](https://htcdev-reborn.pages.dev/open-letter/): A public request to HTC: release an offline bootloader unlock service before HTCdev closes on December 31, 2026.
