@@ -54,18 +54,28 @@
       <div class="rv-body">
 <p class="rv-crumbs"><a href="/devcenter/downloads/">File search</a> &rsaquo; <a href="/devcenter/downloads/devices/">All devices</a> &rsaquo; HTC Desire 516 dual sim</p>
 <p>This is the file HTC listed for the HTC Desire 516 dual sim, covering Android 4.3 and kernel 3.4.0. Match the software version, carrier and region to your phone before you use a file.</p>
-<div class="rv-box"><strong>These are our saved copies, not HTC's server.</strong> Each Download button gets the file from Google. For files over 100 MB, Google first says it can't scan them for viruses. Click <strong>Download anyway</strong> to continue. You can <a href="/status/#checksums">check any file against its checksum</a>. If Google says a file has had too many downloads, try again in a day or look for it on <a href="https://archive.org/search?query=htcdev-reborn" target="_blank" rel="noopener">Internet Archive</a>. You can also <a href="https://drive.google.com/drive/folders/1EaFy0yD7K_uDqdJRWVfm-QhrJ6tB9mb_" target="_blank" rel="noopener">open the whole folder in Google Drive</a>.</div>
+<div class="rv-box"><strong>These are our saved copies, not HTC's server.</strong> Each Download button gets the file from Google. For files over 100 MB, Google first says it can't scan them for viruses. Click <strong>Download anyway</strong> to continue. You can <a href="#check">check your copy</a> with the SHA-256 checksum under each file. If Google says a file has had too many downloads, try again in a day or look for it on <a href="https://archive.org/search?query=htcdev-reborn" target="_blank" rel="noopener">Internet Archive</a>. You can also <a href="https://drive.google.com/drive/folders/1EaFy0yD7K_uDqdJRWVfm-QhrJ6tB9mb_" target="_blank" rel="noopener">open the whole folder in Google Drive</a>.</div>
 <table class="rv-table rv-files">
 <tr><th scope="col">File</th><th scope="col">Kernel</th><th scope="col">Android</th><th scope="col">Size</th><th scope="col">Type</th><th scope="col">Carrier</th><th scope="col">Region</th><th scope="col">Software version</th></tr>
-<tr><td data-label="File">C2-3.4.0-g80ec9c8.zip<div class="rv-get"><a href="https://drive.google.com/uc?export=download&amp;id=1Y48W4pdQbHC79_kOqxiHGltyAQVznnKI" class="white-button" target="_blank" rel="noopener" title="Download C2-3.4.0-g80ec9c8.zip"><span>Download<span class="rv-sr"> C2-3.4.0-g80ec9c8.zip</span></span></a><a href="https://drive.google.com/file/d/1Y48W4pdQbHC79_kOqxiHGltyAQVznnKI/view" class="rv-drive" target="_blank" rel="noopener" title="Open C2-3.4.0-g80ec9c8.zip in Google Drive">Drive<span class="rv-sr">: C2-3.4.0-g80ec9c8.zip</span></a></div></td><td data-label="Kernel">3.4.0</td><td data-label="Android">4.3</td><td data-label="Size">100 MB</td><td data-label="Type">CRC</td><td data-label="Carrier">HTC</td><td data-label="Region">India, EMEA, UKR, RUS</td><td data-label="Software version">1.06.708.001, 1.04.401.001, 1.02.495.001, 1.02.411.001</td></tr>
+<tr id="f-1Y48W4pdQbHC79_kOqxiHGltyAQVznnKI"><td data-label="File">C2-3.4.0-g80ec9c8.zip<div class="rv-get"><a href="https://drive.google.com/uc?export=download&amp;id=1Y48W4pdQbHC79_kOqxiHGltyAQVznnKI" class="white-button" target="_blank" rel="noopener" title="Download C2-3.4.0-g80ec9c8.zip"><span>Download<span class="rv-sr"> C2-3.4.0-g80ec9c8.zip</span></span></a><a href="https://drive.google.com/file/d/1Y48W4pdQbHC79_kOqxiHGltyAQVznnKI/view" class="rv-drive" target="_blank" rel="noopener" title="Open C2-3.4.0-g80ec9c8.zip in Google Drive">Drive<span class="rv-sr">: C2-3.4.0-g80ec9c8.zip</span></a></div></td><td data-label="Kernel">3.4.0</td><td data-label="Android">4.3</td><td data-label="Size">100 MB</td><td data-label="Type">CRC</td><td data-label="Carrier">HTC</td><td data-label="Region">India, EMEA, UKR, RUS</td><td data-label="Software version">1.06.708.001, 1.04.401.001, 1.02.495.001, 1.02.411.001</td></tr>
+<tr class="rv-sum"><td colspan="8"><strong>SHA-256</strong> <code>78ae17645ce55eb5ef9335a4a1775a0f7f919cf91b7ff854f3bbb564f64705a3</code> <button type="button" class="rv-copy" aria-label="Copy the SHA-256 checksum for C2-3.4.0-g80ec9c8.zip">Copy</button></td></tr>
 </table>
+<div id="rv-sum-status" class="rv-sr" role="status" aria-live="polite"></div>
+<h2 class="rv-group" id="check">Check your download</h2>
+<p>A checksum is a fingerprint of a file. Run the command for your computer, with your file's name in place of FILE. If the result matches the SHA-256 shown above, your copy is complete and unchanged.</p>
+<ul>
+<li><strong>Windows:</strong> <code>certutil -hashfile FILE SHA256</code></li>
+<li><strong>Mac:</strong> <code>shasum -a 256 FILE</code></li>
+<li><strong>Linux:</strong> <code>sha256sum FILE</code></li>
+</ul>
 <h2 class="rv-group">Related guides</h2>
 <ul>
 <li><a href="/bootloader/building_kernels/">How to build an HTC kernel from source</a></li>
 <li><a href="/bootloader/">Unlocking an HTC bootloader</a></li>
 <li><a href="/community/">HTC drivers, S-OFF and unlock resources</a></li>
-<li><a href="/assets/data/SHA256SUMS.txt">SHA-256 checksums for the saved files</a></li>
+<li><a href="/assets/data/SHA256SUMS.txt">SHA-256 checksums for all saved files</a></li>
 </ul>
+<script type="text/javascript" src="/assets/js/checksums.js"></script>
       </div>
       <div class="clear"></div>
     </div>

@@ -54,18 +54,27 @@
       <div class="rv-body">
 <p class="rv-crumbs"><a href="/devcenter/downloads/">File search</a> &rsaquo; <a href="/devcenter/downloads/devices/">All devices</a> &rsaquo; HTC X2-HT</p>
 <p>This is the file HTC listed for the HTC X2-HT, covering Android 10.0 and kernel 4.4.192. Match the software version, carrier and region to your phone before you use a file.</p>
-<div class="rv-box"><strong>These are our saved copies, not HTC's server.</strong> Each Download button gets the file from Google. For files over 100 MB, Google first says it can't scan them for viruses. Click <strong>Download anyway</strong> to continue. You can <a href="/status/#checksums">check any file against its checksum</a>. If Google says a file has had too many downloads, try again in a day or look for it on <a href="https://archive.org/search?query=htcdev-reborn" target="_blank" rel="noopener">Internet Archive</a>. You can also <a href="https://drive.google.com/drive/folders/1EaFy0yD7K_uDqdJRWVfm-QhrJ6tB9mb_" target="_blank" rel="noopener">open the whole folder in Google Drive</a>.</div>
+<div class="rv-box"><strong>These are our saved copies, not HTC's server.</strong> Each Download button gets the file from Google. For files over 100 MB, Google first says it can't scan them for viruses. Click <strong>Download anyway</strong> to continue. You can <a href="#check">check your copy</a> with the SHA-256 checksum under each file. If Google says a file has had too many downloads, try again in a day or look for it on <a href="https://archive.org/search?query=htcdev-reborn" target="_blank" rel="noopener">Internet Archive</a>. You can also <a href="https://drive.google.com/drive/folders/1EaFy0yD7K_uDqdJRWVfm-QhrJ6tB9mb_" target="_blank" rel="noopener">open the whole folder in Google Drive</a>.</div>
 <table class="rv-table rv-files">
 <tr><th scope="col">File</th><th scope="col">Kernel</th><th scope="col">Android</th><th scope="col">Size</th><th scope="col">Type</th><th scope="col">Carrier</th><th scope="col">Region</th><th scope="col">Software version</th></tr>
 <tr><td data-label="File">ocluhljapan-4.4.192-perf+.tar.gz<br><strong>Not saved:</strong> already gone from HTC's server. <a href="/status/#needed">Can you help?</a></td><td data-label="Kernel">4.4.192</td><td data-label="Android">10.0</td><td data-label="Size">519.6 MB</td><td data-label="Type">MR</td><td data-label="Carrier">SoftBank</td><td data-label="Region">JP</td><td data-label="Software version">4.75.762.1</td></tr>
 </table>
+<div id="rv-sum-status" class="rv-sr" role="status" aria-live="polite"></div>
+<h2 class="rv-group" id="check">Check your download</h2>
+<p>A checksum is a fingerprint of a file. Run the command for your computer, with your file's name in place of FILE. If the result matches the SHA-256 shown above, your copy is complete and unchanged.</p>
+<ul>
+<li><strong>Windows:</strong> <code>certutil -hashfile FILE SHA256</code></li>
+<li><strong>Mac:</strong> <code>shasum -a 256 FILE</code></li>
+<li><strong>Linux:</strong> <code>sha256sum FILE</code></li>
+</ul>
 <h2 class="rv-group">Related guides</h2>
 <ul>
 <li><a href="/bootloader/building_kernels/">How to build an HTC kernel from source</a></li>
 <li><a href="/bootloader/">Unlocking an HTC bootloader</a></li>
 <li><a href="/community/">HTC drivers, S-OFF and unlock resources</a></li>
-<li><a href="/assets/data/SHA256SUMS.txt">SHA-256 checksums for the saved files</a></li>
+<li><a href="/assets/data/SHA256SUMS.txt">SHA-256 checksums for all saved files</a></li>
 </ul>
+<script type="text/javascript" src="/assets/js/checksums.js"></script>
       </div>
       <div class="clear"></div>
     </div>
