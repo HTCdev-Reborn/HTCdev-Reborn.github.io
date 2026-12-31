@@ -54,21 +54,21 @@
       <div class="rv-body">
 
     <div id="rv-status-page" class="st" data-feed="https://htcdev-reborn-status.kashccotton.workers.dev/">
-    <p class="st-intro">We saved the files HTC still offered in its Download Center. Now we are uploading them to places where they can stay after HTC closes htcdev.com on December 31, 2026. This page shows how far along that is.</p>
+    <p class="st-intro">We saved the files HTC still offered in its Download Center. You can download them here from Google Drive, and we are adding a second public copy to Internet Archive. This page shows how far along that is.</p>
     <p class="st-updated"><span class="st-light" id="st-light"></span><span id="st-updated">Loading live progress&hellip;</span></p>
     <noscript><p class="rv-notice">Live progress needs JavaScript. You can also see the uploaded files directly on <a href="https://archive.org/search?query=htcdev-reborn" target="_blank" rel="noopener">Internet Archive</a>.</p></noscript>
 
     <div class="st-pair">
       <div class="st-half">
         <h2>Internet Archive</h2>
-        <p>The public copy. Anyone can download from it.</p>
+        <p>A second public copy, with torrents.</p>
         <p class="st-percent" id="st-ia-percent">&ndash;</p>
         <div class="st-bar st-big"><div id="st-ia-bar"></div></div>
         <dl id="st-ia-facts"></dl>
       </div>
       <div class="st-half st-second">
         <h2>Google Drive</h2>
-        <p>A private backup, in case the public copy is ever lost.</p>
+        <p>The main copy. This site's <a href="/devcenter/downloads/">download buttons</a> use it.</p>
         <p class="st-percent" id="st-drive-percent">&ndash;</p>
         <div class="st-bar st-big"><div id="st-drive-bar"></div></div>
         <dl id="st-drive-facts"></dl>
@@ -92,7 +92,7 @@
       <li><strong>Website:</strong> HTC's public pages are saved, plus 195 older files found through the Wayback Machine. They are on <a href="https://archive.org/details/htcdev-reborn-site-and-catalog-2026" target="_blank" rel="noopener">Internet Archive</a>.</li>
     </ul>
 
-    <h2>Files we still need</h2>
+    <h2 id="needed">Files we still need</h2>
     <p>HTC's server no longer has these kernel sources. If you have a copy of any of them, please <a href="https://github.com/HTCdev-Reborn/htcdev-reborn/issues" target="_blank" rel="noopener">tell us on GitHub</a>.</p>
     <ul>
       <li><strong>Dream:</strong> dream_9af60ed4.tar.bz2</li>
@@ -107,7 +107,7 @@
     </ul>
     <p>Four more catalog entries never named a file, so we can't tell for certain what they were.</p>
 
-    <h2>Check your files</h2>
+    <h2 id="checksums">Check your files</h2>
     <p>These lists hold the SHA-256 checksum of every saved file, so you can confirm that a copy is complete and unchanged.</p>
     <ul>
       <li><a href="/assets/data/SHA256SUMS.txt">Download Center checksums</a> (1,688 files)</li>

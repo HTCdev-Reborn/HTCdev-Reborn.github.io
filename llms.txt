@@ -26,9 +26,11 @@ Prefer the JSON to the search page, which shows 15 rows at a time using JavaScri
 - `kernel`, `android_version`: for example `3.10.49` and `v6.0`
 - `description`: usually the software version number
 - `size_label`: size as HTC displayed it. `size_bytes_est` is an estimate and may be null
-- `filename`, `url`: the file name and its address
+- `filename`, `url`: the file name and HTC's address for it
+- `drive`: the ID of this archive's copy on Google Drive
+- `saved_as`: the real file name, where HTC's catalog had it wrong
 
-The `url` values point to HTC's own server (dl4.htc.com), not to this site. It sends any request that does not come from htcdev.com to HTC's homepage, and may stop working after HTC closes the service. Archiving of all these files is in progress.
+To download a file, take its `drive` value and open `https://drive.google.com/uc?export=download&id=DRIVE_ID`. No sign-in is needed. For files over 100 MB, Google first returns a page saying it cannot scan the file for viruses, with a form to confirm the download. Rows without `drive` are files HTC's server no longer had. If Google says a file has had too many downloads, try again a day later or look for it on Internet Archive. The `url` values are HTC's original addresses, kept as a record. SHA-256 checksums are in https://htcdev-reborn.pages.dev/assets/data/SHA256SUMS.txt.
 
 ## Bootloader
 
